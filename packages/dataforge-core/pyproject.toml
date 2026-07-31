@@ -4,7 +4,10 @@ version = "0.1.0"
 description = "DataForge Core Engine Abstractions"
 readme = "README.md"
 requires-python = ">=3.10"
-dependencies = []
+dependencies = [
+    "pyyaml>=6.0",
+]
+
 
 [build-system]
 requires = ["hatchling"]
