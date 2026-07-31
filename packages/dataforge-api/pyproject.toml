@@ -1,0 +1,15 @@
+[project]
+name = "dataforge-api"
+version = "0.1.0"
+description = "DataForge Application Programming Interface Server"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "dataforge-core",
+    "fastapi>=0.100.0",
+    "uvicorn>=0.22.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
