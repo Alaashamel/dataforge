@@ -1,0 +1,13 @@
+[project]
+name = "dataforge-reports"
+version = "0.1.0"
+description = "DataForge Reports Engine"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "dataforge-core",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
