@@ -1,0 +1,18 @@
+site_name: DataForge
+site_description: "Open-Source Data & ML Quality Engineering Toolkit"
+site_author: DataForge Maintainers
+theme:
+  name: material
+  palette:
+    scheme: slate
+    primary: indigo
+    accent: indigo
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - content.code.copy
+
+nav:
+  - Home: index.md
+  - Quick Start: quickstart.md
+  - Architecture: architecture.md
