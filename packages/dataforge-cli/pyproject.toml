@@ -16,3 +16,7 @@ build-backend = "hatchling.build"
 
 [project.scripts]
 dataforge = "dataforge.cli.main:app"
+
+[tool.uv.sources]
+dataforge-core = { workspace = true }
+
