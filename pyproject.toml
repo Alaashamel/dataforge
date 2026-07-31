@@ -1,0 +1,10 @@
+[project]
+name = "dataforge-workspace"
+version = "0.1.0"
+description = "DataForge Workspace Root"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.uv]
+workspace = { members = ["packages/*"] }
