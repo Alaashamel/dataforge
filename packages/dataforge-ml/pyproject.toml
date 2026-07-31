@@ -1,0 +1,13 @@
+[project]
+name = "dataforge-ml"
+version = "0.1.0"
+description = "DataForge ML Health Subsystem"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "dataforge-core",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
