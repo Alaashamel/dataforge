@@ -1,0 +1,62 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+.venv
+venv/
+ENV/
+env/
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Testing / Coverage
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.tox/
+.noseids
+nosetests.xml
+coverage.xml
+*,cover
+
+# Node / React Dashboard
+apps/dashboard/node_modules/
+apps/dashboard/build/
+apps/dashboard/dist/
+.eslintcache
+
+# Local configuration / secrets
+.env
+.env.*
+dataforge.yaml
+
+# OS files
+.DS_Store
+Thumbs.db
