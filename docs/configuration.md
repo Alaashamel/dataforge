@@ -1,38 +1,40 @@
 # Configuration
 
-DataForge uses a hierarchical configuration system.
+DataForge configuration follows a strict hierarchical precedence model.
 
-## Precedence Order (highest to lowest)
+## Precedence (highest to lowest)
 
-1. **CLI flags** — Command-line arguments override everything.
-2. **Environment variables** — Variables prefixed with `DATAFORGE_` (e.g. `DATAFORGE_LOG_LEVEL=DEBUG`).
-3. **Config file** — A `dataforge.yaml` file in the working directory or specified via `DATAFORGE_CONFIG_PATH`.
-4. **Defaults** — Built-in default values.
+1. **CLI Flags** — command-line arguments override everything
+2. **Environment Variables** — `DATAFORGE_*` variables
+3. **Config File** — `dataforge.yaml` in the current working directory
+4. **Defaults** — built-in framework defaults
 
-## Default Values
+## Configuration File
 
-| Key            | Default                                                       |
-| -------------- | ------------------------------------------------------------- |
-| `log_level`    | `INFO`                                                        |
-| `log_format`   | `JSON`                                                        |
-| `database_url` | `postgresql://postgres:password@localhost:5432/dataforge`      |
-| `redis_url`    | `redis://localhost:6379/0`                                    |
-| `ai_provider`  | `openai`                                                      |
-| `ai_api_key`   | (empty)                                                       |
-
-## Example `dataforge.yaml`
+DataForge looks for `dataforge.yaml` in the current working directory.
 
 ```yaml
-log_level: DEBUG
-log_format: TEXT
-database_url: postgresql://user:pass@db.example.com:5432/mydb
+log_level: INFO
+log_format: JSON
+database_url: postgresql://postgres:password@localhost:5432/dataforge
+redis_url: redis://localhost:6379/0
+ai_provider: openai
+ai_api_key: ""
 ```
 
 ## Environment Variables
 
-Every key in the config table maps to an environment variable with the `DATAFORGE_` prefix:
+All configuration keys can be set via environment variables using the prefix `DATAFORGE_`.
 
 ```bash
-export DATAFORGE_LOG_LEVEL=WARNING
-export DATAFORGE_DATABASE_URL=postgresql://prod:secret@prodhost/dataforge
+export DATAFORGE_LOG_LEVEL=DEBUG
+export DATAFORGE_DATABASE_URL=postgresql://user:pass@host:5432/db
 ```
+
+## CLI Flags
+
+CLI flags take highest precedence. See `dataforge --help` for available flags.
+
+## Validation
+
+Invalid configuration values raise `ConfigurationError` with descriptive messages explaining the valid options.
